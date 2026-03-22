@@ -1,0 +1,8 @@
+useDynLib(rlibpostal, .registration = TRUE)
+importFrom(Rcpp, evalCpp)
+export(libpostal_init)
+export(libpostal_is_initialized)
+export(libpostal_is_parser_initialized)
+export(libpostal_teardown_all)
+export(libpostal_expand_address)
+export(libpostal_parse_address)
